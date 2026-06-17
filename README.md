@@ -42,7 +42,7 @@ uv pip install py-sandbox[mcp]
 For development:
 
 ```bash
-git clone https://github.com/nobody/py-sandbox-mcp.git
+git clone https://github.com/LostSyscall/pysandbox.git
 cd py-sandbox-mcp
 uv sync
 ```
